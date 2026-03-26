@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Slimeworks</title>
+    <style>
+      body {
+        background-color: #000;
+      }
+      
+      #physDisplay,#pherDisplay {
+        border: 1px solid #fff;
+      }
+      
+      #console {
+        background-color: #444;
+      }
+      
+      h1,#console,p,label {
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Slimeworks</h1><hr>
+    <canvas id="physDisplay" width="512" height="512"></canvas>
+    <canvas id="pherDisplay" width="512" height="512"></canvas><br>
+    
+    <textarea id="console" cols="50" rows="20" readonly></textarea><br>
+    <textarea id="options" cols="50" rows="10"></textarea><br>
+    
+    <button id="startTraining">Start Training</button>
+    <input id="loadBrain" type="file" accept=".json" /><br>
+    <label for="loadOption">What to do with loaded brain?</label>
+    <select id="loadOption" name="loadOption">
+      <option value="train">Train</option>
+      <option value="run">Run</option>
+      <option value="test">Test</option>
+    </select>
+    
+    <script src="./src/perlin_noise.js"></script>
+    <script src="./src/main.js"></script>
+  </body>
+</html>
